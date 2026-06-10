@@ -1,10 +1,12 @@
 {
     "key.categories.wheel_keybinding_extended_1780995072": "滚轮按键绑定扩展",
-    "key.wheel_keybinding_extended_1780995072.wheel_forward": "滚轮前滚",
-    "key.wheel_keybinding_extended_1780995072.wheel_backward": "滚轮后滚",
-    "key.mouse.1000": "鼠标滚轮前滚",
-    "key.mouse.1001": "鼠标滚轮后滚",
+    "key.wheel_keybinding_extended_1780995072.wheel_forward": "滚轮后滚",
+    "key.wheel_keybinding_extended_1780995072.wheel_backward": "滚轮前滚",
+    "key.mouse.1000": "鼠标滚轮后滚",
+    "key.mouse.1001": "鼠标滚轮前滚",
     "gui.wheel_keybinding_extended_1780995072.reset_wheel": "解除滚轮监听",
+    "commands.wheel_keybinding_extended_1780995072.mDisableWheelBind.success": "已恢复 %s 个绑定到默认值",
+    "commands.wheel_keybinding_extended_1780995072.mDisableWheelBind.fail": "无法执行：玩家不存在",
 
     "scancode.58": "Fn+F1",
     "scancode.59": "Fn+F2",

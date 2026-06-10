@@ -22,7 +22,7 @@ public class ScreenHandler {
         if (event.getScreen() instanceof PauseScreen) {
             int btnWidth = 150;
             int x = (event.getScreen().width - btnWidth) / 2;
-            int y = (int) (event.getScreen().height * 0.60);
+            int y = event.getScreen().height - 30;
             event.addListener(Button.builder(
                     Component.translatable("gui." + WheelKeybindingExtendedMod.MODID + ".reset_wheel"),
                     btn -> resetAllWheelBindings()
@@ -35,8 +35,8 @@ public class ScreenHandler {
         if (mc.player == null) return;
         for (KeyMapping km : mc.options.keyMappings) {
             if (km.getKey().equals(ModKeyMappings.WHEEL_FORWARD_KEY) || km.getKey().equals(ModKeyMappings.WHEEL_BACKWARD_KEY)) {
-                km.setKeyModifierAndCode(net.neoforged.neoforge.client.settings.KeyModifier.NONE, InputConstants.UNKNOWN);
-                mc.options.setKey(km, InputConstants.UNKNOWN);
+                km.setToDefault();
+                mc.options.setKey(km, km.getDefaultKey());
             }
         }
     }
@@ -49,8 +49,8 @@ public class ScreenHandler {
 
             if (selected != null) {
                 InputConstants.Key targetKey = delta > 0
-                        ? ModKeyMappings.WHEEL_FORWARD_KEY
-                        : ModKeyMappings.WHEEL_BACKWARD_KEY;
+                        ? ModKeyMappings.WHEEL_BACKWARD_KEY
+                        : ModKeyMappings.WHEEL_FORWARD_KEY;
                 selected.setKeyModifierAndCode(net.neoforged.neoforge.client.settings.KeyModifier.NONE, targetKey);
                 Minecraft.getInstance().options.setKey(selected, targetKey);
                 keyBindsScreen.selectedKey = null;

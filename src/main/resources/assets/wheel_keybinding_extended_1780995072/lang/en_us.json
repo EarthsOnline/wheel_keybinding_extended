@@ -1,10 +1,12 @@
 {
     "key.categories.wheel_keybinding_extended_1780995072": "Wheel Keybinding Extended",
-    "key.wheel_keybinding_extended_1780995072.wheel_forward": "Wheel Forward",
-    "key.wheel_keybinding_extended_1780995072.wheel_backward": "Wheel Backward",
-    "key.mouse.1000": "Mouse Wheel Forward",
-    "key.mouse.1001": "Mouse Wheel Backward",
+    "key.wheel_keybinding_extended_1780995072.wheel_forward": "Wheel Backward",
+    "key.wheel_keybinding_extended_1780995072.wheel_backward": "Wheel Forward",
+    "key.mouse.1000": "Mouse Wheel Backward",
+    "key.mouse.1001": "Mouse Wheel Forward",
     "gui.wheel_keybinding_extended_1780995072.reset_wheel": "Clear Wheel Bindings",
+    "commands.wheel_keybinding_extended_1780995072.mDisableWheelBind.success": "Restored %s bindings to defaults",
+    "commands.wheel_keybinding_extended_1780995072.mDisableWheelBind.fail": "Cannot execute: player not available",
 
     "scancode.58": "Fn+F1",
     "scancode.59": "Fn+F2",
