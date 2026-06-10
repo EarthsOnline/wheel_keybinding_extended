@@ -1,0 +1,21 @@
+{
+    "key.categories.wheel_keybinding_extended_1780995072": "Wheel Keybinding Extended",
+    "key.wheel_keybinding_extended_1780995072.wheel_forward": "Wheel Forward",
+    "key.wheel_keybinding_extended_1780995072.wheel_backward": "Wheel Backward",
+    "key.mouse.1000": "Mouse Wheel Forward",
+    "key.mouse.1001": "Mouse Wheel Backward",
+    "gui.wheel_keybinding_extended_1780995072.reset_wheel": "Clear Wheel Bindings",
+
+    "scancode.58": "Fn+F1",
+    "scancode.59": "Fn+F2",
+    "scancode.60": "Fn+F3",
+    "scancode.61": "Fn+F4",
+    "scancode.62": "Fn+F5",
+    "scancode.63": "Fn+F6",
+    "scancode.64": "Fn+F7",
+    "scancode.65": "Fn+F8",
+    "scancode.66": "Fn+F9",
+    "scancode.67": "Fn+F10",
+    "scancode.68": "Fn+F11",
+    "scancode.69": "Fn+F12"
+}
